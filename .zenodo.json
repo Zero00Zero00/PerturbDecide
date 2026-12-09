@@ -31,5 +31,6 @@
     "shared controls",
     "decision analysis",
     "reproducibility"
-  ]
+  ],
+  "license": "MIT"
 }
