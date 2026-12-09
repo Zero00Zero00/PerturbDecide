@@ -1,0 +1,35 @@
+{
+  "title": "PerturbDecide: software and reproduction scripts for evaluating follow-up decisions in transcriptomic perturbation screens",
+  "description": "Python software and reproduction scripts for shared-control variance, held-out scoring of locked actions, and directional bounds on the gain a confirmation can establish. The software distribution contains reusable implementation and scripts.",
+  "creators": [
+    {
+      "name": "Xiao, Ningkun"
+    },
+    {
+      "name": "Chen, Yan"
+    },
+    {
+      "name": "Huang, Xinlin"
+    },
+    {
+      "name": "Tuzankina, Irina"
+    },
+    {
+      "name": "Chereshnev, Valery"
+    },
+    {
+      "name": "Zhao, Xin"
+    },
+    {
+      "name": "Liu, Guojun"
+    }
+  ],
+  "upload_type": "software",
+  "keywords": [
+    "experimental design",
+    "perturbation screens",
+    "shared controls",
+    "decision analysis",
+    "reproducibility"
+  ]
+}

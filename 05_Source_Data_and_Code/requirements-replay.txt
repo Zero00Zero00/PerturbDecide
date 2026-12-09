@@ -1,0 +1,5 @@
+# Verified with Python 3.10.1. Set up the local environment before running.
+numpy==2.2.6
+scipy==1.15.3
+h5py==3.16.0
+matplotlib==3.10.9
